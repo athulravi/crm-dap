@@ -137,6 +137,7 @@ export const NoteInputs = ({
           <Button
             variant="link"
             size="sm"
+            data-guide="note-show-options"
             onClick={() => {
               setDisplayMore(!displayMore);
             }}

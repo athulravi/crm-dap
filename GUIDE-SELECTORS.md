@@ -26,6 +26,7 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `deal-pipeline` | Kanban board container | `#/deals` |
 | `deal-column-<stage>` | One board column. Stages: `opportunity`, `proposal-sent`, `in-negociation` (sic, the app's own spelling), `won`, `lost`, `delayed` | `#/deals` |
 | `note-text` | Add note text box | Contact page, Notes tab (and deal page) |
+| `note-show-options` | "Show options" link under the note box. It disappears once clicked, because the options then stay open | Contact page, Notes tab |
 | `note-status` | Note status dropdown (Cold / Warm / Hot / In Contract); on the select button itself. Hidden until "Show options" is clicked under the note box | Contact page, Notes tab |
 | `note-save` | "Add this note" button | Contact page, Notes tab (and deal page) |
 | `add-task` | "Add task" button | Contact page (Tasks tab) and dashboard task list |
