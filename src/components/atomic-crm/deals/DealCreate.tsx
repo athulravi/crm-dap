@@ -85,7 +85,7 @@ export const DealCreate = ({ open }: { open: boolean }) => {
             }}
           >
             <DealInputs />
-            <FormToolbar />
+            <FormToolbar saveGuide="deal-save" />
           </Form>
         </CreateBase>
       </DialogContent>

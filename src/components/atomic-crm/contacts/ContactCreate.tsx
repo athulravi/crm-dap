@@ -34,7 +34,7 @@ export const ContactCreate = ({
             <Card>
               <CardContent>
                 <ContactInputs />
-                <FormToolbar />
+                <FormToolbar saveGuide="contact-save" />
               </CardContent>
             </Card>
           </Form>

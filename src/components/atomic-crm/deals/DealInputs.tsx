@@ -32,7 +32,12 @@ export const DealInputs = () => {
 const DealInfoInputs = () => {
   return (
     <div className="flex flex-col gap-4 flex-1">
-      <TextInput source="name" validate={required()} helperText={false} />
+      <TextInput
+        source="name"
+        validate={required()}
+        helperText={false}
+        data-guide="deal-name"
+      />
       <TextInput source="description" multiline rows={3} helperText={false} />
     </div>
   );
@@ -78,6 +83,7 @@ const DealMiscInputs = () => {
       />
       <NumberInput
         source="amount"
+        data-guide="deal-amount"
         defaultValue={0}
         helperText={false}
         validate={required()}
@@ -89,6 +95,7 @@ const DealMiscInputs = () => {
       />
       <SelectInput
         source="stage"
+        data-guide="deal-stage"
         choices={dealStages}
         optionText="label"
         optionValue="value"

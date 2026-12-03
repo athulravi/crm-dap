@@ -63,6 +63,7 @@ const CompanyDisplayInputs = () => {
       />
       <TextInput
         source="name"
+        data-guide="company-name"
         className="w-full h-fit"
         validate={required()}
         helperText={false}

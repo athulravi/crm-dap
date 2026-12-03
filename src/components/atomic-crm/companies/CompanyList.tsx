@@ -52,6 +52,7 @@ const CompanyListActions = () => {
       <DataImportButton resource="companies" />
       <ExportButton />
       <CreateButton
+        data-guide="new-company"
         label={translate("resources.companies.action.new", {
           _: "New Company",
         })}

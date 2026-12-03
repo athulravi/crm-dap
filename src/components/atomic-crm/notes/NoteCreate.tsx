@@ -108,6 +108,7 @@ const NoteCreateButton = ({
     <div className="flex justify-end">
       <SaveButton
         type="button"
+        data-guide="note-save"
         label={translate("resources.notes.action.add_this")}
         transform={(data) => ({
           ...data,

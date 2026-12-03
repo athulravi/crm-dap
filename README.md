@@ -1,5 +1,7 @@
 # Atomic CRM
 
+> **Brightline CRM** is a fictional demo for the made-up company Brightline Solutions. It is a fork of [Atomic CRM](https://github.com/marmelab/atomic-crm) by Marmelab, used under the MIT license.
+
 A full-featured CRM built with React, shadcn-admin-kit, and Supabase.
 
 <https://github.com/user-attachments/assets/0d7554b5-49ef-41c6-bcc9-a76214fc5c99>

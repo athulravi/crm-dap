@@ -82,6 +82,7 @@ export const AddTask = ({
                   variant="ghost"
                   className="p-2 cursor-pointer"
                   onClick={handleOpen}
+                  data-guide="add-task"
                   aria-label={translate("resources.tasks.action.create")}
                 />
               }
@@ -99,6 +100,7 @@ export const AddTask = ({
             variant="outline"
             className="h-6 cursor-pointer"
             onClick={handleOpen}
+            data-guide="add-task"
             size="sm"
           >
             <Plus className="w-4 h-4" />
@@ -131,7 +133,7 @@ export const AddTask = ({
               </DialogHeader>
               <TaskFormContent selectContact={selectContact} />
               <DialogFooter className="w-full justify-end">
-                <SaveButton />
+                <SaveButton data-guide="task-save" />
               </DialogFooter>
             </Form>
           </DialogContent>

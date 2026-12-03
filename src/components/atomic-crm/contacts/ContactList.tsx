@@ -91,7 +91,7 @@ const ContactListActions = () => (
     <SortButton fields={["first_name", "last_name", "last_seen"]} />
     <DataImportButton resource="contacts" />
     <ExportButton exporter={exporter} />
-    <CreateButton />
+    <CreateButton data-guide="new-contact" />
   </TopToolbar>
 );
 

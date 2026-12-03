@@ -1,7 +1,6 @@
 import {
   company as fakerCompany,
   internet,
-  lorem,
   name,
   phone,
   random,
@@ -11,6 +10,7 @@ import { defaultNoteStatuses } from "../../../root/defaultConfiguration";
 import { contactGender } from "../../../contacts/contactModel";
 import type { Company, Contact } from "../../../types";
 import type { Db } from "./types";
+import { randomContactBackground } from "./content";
 import { randomDate, weightedBoolean } from "./utils";
 
 const maxContacts = {
@@ -83,7 +83,7 @@ export const generateContacts = (db: Db, size = 500): Required<Contact>[] => {
       company_name: company.name,
       email_jsonb,
       phone_jsonb,
-      background: lorem.sentence(),
+      background: randomContactBackground(),
       acquisition: random.arrayElement(["inbound", "outbound"]),
       avatar,
       first_seen: first_seen,

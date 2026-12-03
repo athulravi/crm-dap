@@ -1,6 +1,7 @@
-import { datatype, lorem, random } from "faker/locale/en_US";
+import { random } from "faker/locale/en_US";
 
 import type { Db } from "./types";
+import { randomDealNote } from "./content";
 import { randomDate } from "./utils";
 
 export const generateDealNotes = (db: Db) => {
@@ -9,7 +10,7 @@ export const generateDealNotes = (db: Db) => {
     return {
       id,
       deal_id: deal.id,
-      text: lorem.paragraphs(datatype.number({ min: 1, max: 4 })),
+      text: randomDealNote(),
       date: randomDate(
         new Date(db.deals[deal.id as number].created_at),
       ).toISOString(),

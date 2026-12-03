@@ -3,11 +3,11 @@ import {
   company,
   datatype,
   internet,
-  lorem,
   phone,
   random,
 } from "faker/locale/en_US";
 
+import { randomCompanyDescription } from "./content";
 import { randomDate } from "./utils";
 import { defaultCompanySectors } from "../../../root/defaultConfiguration";
 import type { Company, RAFile } from "../../../types";
@@ -24,7 +24,7 @@ export const generateCompanies = (db: Db, size = 55): Required<Company>[] => {
       id,
       name: name,
       logo: {
-        title: lorem.text(1),
+        title: `${name} logo`,
         src: `https://marmelab.com/react-admin-crm/logos/${id}.png`,
       } as RAFile,
       sector: random.arrayElement(defaultCompanySectors).value,
@@ -43,10 +43,10 @@ export const generateCompanies = (db: Db, size = 55): Required<Company>[] => {
       // at least 1/3rd of companies for Jane Doe
       sales_id: datatype.number(2) === 0 ? 0 : random.arrayElement(db.sales).id,
       created_at: randomDate().toISOString(),
-      description: lorem.paragraph(),
+      description: randomCompanyDescription(),
       revenue: random.arrayElement(["$1M", "$10M", "$100M", "$1B"]),
       tax_identifier: random.alphaNumeric(10),
-      country: random.arrayElement(["USA", "France", "UK"]),
+      country: random.arrayElement(["USA", "Canada", "UK"]),
       context_links: [],
     };
   });

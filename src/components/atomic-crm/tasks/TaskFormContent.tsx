@@ -21,6 +21,7 @@ export const TaskFormContent = ({
         // still slides in, and iOS would scroll the form out of view
         data-autofocus
         source="text"
+        data-guide="task-text"
         validate={required()}
         multiline
         className="m-0"

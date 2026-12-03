@@ -72,8 +72,18 @@ const ContactIdentityInputs = () => {
         optionValue="value"
         defaultValue={contactGender[0].value}
       />
-      <TextInput source="first_name" validate={required()} helperText={false} />
-      <TextInput source="last_name" validate={required()} helperText={false} />
+      <TextInput
+        source="first_name"
+        validate={required()}
+        helperText={false}
+        data-guide="contact-first-name"
+      />
+      <TextInput
+        source="last_name"
+        validate={required()}
+        helperText={false}
+        data-guide="contact-last-name"
+      />
     </div>
   );
 };
@@ -151,6 +161,7 @@ const ContactPersonalInformationInputs = () => {
         >
           <TextInput
             source="email"
+            data-guide="contact-email"
             className="w-full"
             helperText={false}
             label={false}

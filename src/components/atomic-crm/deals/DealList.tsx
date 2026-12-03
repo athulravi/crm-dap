@@ -129,7 +129,7 @@ const DealActions = () => (
     <FilterButton />
     <DataImportButton resource="deals" />
     <ExportButton />
-    <CreateButton label="resources.deals.action.new" />
+    <CreateButton label="resources.deals.action.new" data-guide="new-deal" />
   </TopToolbar>
 );
 

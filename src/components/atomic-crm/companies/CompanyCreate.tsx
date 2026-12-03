@@ -31,6 +31,7 @@ export const CompanyCreate = () => {
                 >
                   <CancelButton />
                   <SaveButton
+                    data-guide="company-save"
                     label={translate("resources.companies.action.create", {
                       _: "Create Company",
                     })}

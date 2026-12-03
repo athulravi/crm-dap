@@ -1,5 +1,5 @@
 import { add } from "date-fns";
-import { datatype, lorem, random } from "faker/locale/en_US";
+import { datatype, random } from "faker/locale/en_US";
 
 import {
   defaultDealCategories,
@@ -7,6 +7,7 @@ import {
 } from "../../../root/defaultConfiguration";
 import type { Deal } from "../../../types";
 import type { Db } from "./types";
+import { randomDealDescription, randomDealName } from "./content";
 import { randomDate } from "./utils";
 
 export const generateDeals = (db: Db): Deal[] => {
@@ -17,7 +18,6 @@ export const generateDeals = (db: Db): Deal[] => {
       db.contacts.filter((contact) => contact.company_id === company.id),
       datatype.number({ min: 1, max: 3 }),
     );
-    const lowercaseName = lorem.words();
     const created_at = randomDate(new Date(company.created_at)).toISOString();
 
     const expected_closing_date = randomDate(
@@ -29,12 +29,12 @@ export const generateDeals = (db: Db): Deal[] => {
 
     return {
       id,
-      name: lowercaseName[0].toUpperCase() + lowercaseName.slice(1),
+      name: randomDealName(),
       company_id: company.id,
       contact_ids: contacts.map((contact) => contact.id),
       categories: [random.arrayElement(defaultDealCategories).value],
       stage: random.arrayElement(defaultDealStages).value,
-      description: lorem.paragraphs(datatype.number({ min: 1, max: 4 })),
+      description: randomDealDescription(),
       amount: datatype.number(1000) * 100,
       created_at,
       updated_at: randomDate(new Date(created_at)).toISOString(),

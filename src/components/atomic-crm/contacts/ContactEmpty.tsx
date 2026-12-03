@@ -47,7 +47,10 @@ export const ContactEmpty = () => {
             </Button>
           ) : (
             <>
-              <CreateButton label="resources.contacts.action.new" />
+              <CreateButton
+                label="resources.contacts.action.new"
+                data-guide="new-contact"
+              />
               <DataImportButton resource="contacts" />
             </>
           )}

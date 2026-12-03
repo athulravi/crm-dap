@@ -12,6 +12,7 @@ import { cn } from "@/lib/utils";
 
 export type CreateButtonProps = {
   label?: string;
+  "data-guide"?: string;
   resource?: string;
 };
 
@@ -60,6 +61,7 @@ export const CreateButton = (props: CreateButtonProps) => {
       className={cn(buttonVariants({ variant: "outline" }))}
       to={link}
       onClick={stopPropagation}
+      data-guide={props["data-guide"]}
       aria-label={typeof label === "string" ? label : undefined}
     >
       <Plus />

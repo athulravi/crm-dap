@@ -9,6 +9,8 @@ import { DropdownMenuItem } from "@/components/ui/dropdown-menu";
 import { useConfigurationContext } from "../root/ConfigurationContext";
 import { ImportPage } from "../misc/ImportPage";
 import { ChangelogPage } from "../misc/ChangelogPage";
+import { PersonaMenu } from "../demo/PersonaMenu";
+import { config } from "../root/config";
 import { GlobalSearchButton } from "../search/GlobalSearchButton";
 
 const Header = () => {
@@ -56,6 +58,7 @@ const Header = () => {
                   <NavigationTab
                     label={translate("ra.page.dashboard")}
                     to="/"
+                    guide="nav-dashboard"
                     isActive={currentPath === "/"}
                   />
                   <NavigationTab
@@ -63,6 +66,7 @@ const Header = () => {
                       smart_count: 2,
                     })}
                     to="/contacts"
+                    guide="nav-contacts"
                     isActive={currentPath === "/contacts"}
                   />
                   <NavigationTab
@@ -70,6 +74,7 @@ const Header = () => {
                       smart_count: 2,
                     })}
                     to="/companies"
+                    guide="nav-companies"
                     isActive={currentPath === "/companies"}
                   />
                   <NavigationTab
@@ -77,6 +82,7 @@ const Header = () => {
                       smart_count: 2,
                     })}
                     to="/deals"
+                    guide="nav-deals"
                     isActive={currentPath === "/deals"}
                   />
                 </nav>
@@ -86,6 +92,7 @@ const Header = () => {
                 <ThemeModeToggle />
                 <RefreshButton />
                 <UserMenu>
+                  {config.isDemo ? <PersonaMenu /> : null}
                   <ProfileMenu />
                   <CanAccess resource="sales" action="list">
                     <UsersMenu />
@@ -109,13 +116,16 @@ const NavigationTab = ({
   label,
   to,
   isActive,
+  guide,
 }: {
+  guide: string;
   label: string;
   to: string;
   isActive: boolean;
 }) => (
   <Link
     to={to}
+    data-guide={guide}
     className={`px-6 py-3 text-sm font-medium transition-colors border-b-2 ${
       isActive
         ? "text-secondary-foreground border-secondary-foreground"

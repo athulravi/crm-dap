@@ -1,0 +1,36 @@
+# Guide selectors
+
+Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]`).
+
+| data-guide | Element | Page |
+|---|---|---|
+| `nav-dashboard` | Main nav: Dashboard tab | All pages |
+| `nav-contacts` | Main nav: Contacts tab | All pages |
+| `nav-companies` | Main nav: Companies tab | All pages |
+| `nav-deals` | Main nav: Deals tab | All pages |
+| `demo-persona-menu` | "Demo persona" group in the user menu | All pages (open the avatar menu) |
+| `demo-persona-rep-new` / `demo-persona-rep-exp` / `demo-persona-mgr-01` | Persona options | User menu |
+| `new-contact` | "New contact" button | `#/contacts` (also empty state) |
+| `contact-first-name` | First name field | `#/contacts/create` and contact edit |
+| `contact-last-name` | Last name field | `#/contacts/create` and contact edit |
+| `contact-email` | Email field | `#/contacts/create` and contact edit |
+| `contact-save` | Save button | `#/contacts/create` |
+| `new-company` | "New company" button | `#/companies` |
+| `company-name` | Company name field | `#/companies/create` and company edit |
+| `company-save` | Create company button | `#/companies/create` |
+| `new-deal` | "New deal" button | `#/deals` (also empty state) |
+| `deal-name` | Deal name field | New deal dialog (`#/deals/create`) |
+| `deal-stage` | Stage select | New deal dialog |
+| `deal-amount` | Amount field | New deal dialog |
+| `deal-save` | Save button | New deal dialog |
+| `deal-pipeline` | Kanban board container | `#/deals` |
+| `deal-column-<stage>` | One board column. Stages: `opportunity`, `proposal-sent`, `in-negociation` (sic, the app's own spelling), `won`, `lost`, `delayed` | `#/deals` |
+| `note-text` | Add note text box | Contact page, Notes tab (and deal page) |
+| `note-save` | "Add this note" button | Contact page, Notes tab (and deal page) |
+| `add-task` | "Add task" button | Contact page (Tasks tab) and dashboard task list |
+| `task-text` | Task description field | Add task dialog |
+| `task-save` | Save button | Add task dialog |
+
+Notes:
+- The app uses hash URLs (for example `https://athulravi.github.io/crm-dap/#/deals`). Use "URL contains" rules on the part after `#`.
+- Some fields exist twice in the DOM only when two forms are open at once (for example a dialog over a page); scope with a parent selector if needed.

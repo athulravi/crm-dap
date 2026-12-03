@@ -96,6 +96,7 @@ export const NoteInputs = ({
     <div ref={containerRef} className="space-y-2">
       <TextInput
         source="text"
+        data-guide="note-text"
         label={false}
         multiline
         helperText={false}
