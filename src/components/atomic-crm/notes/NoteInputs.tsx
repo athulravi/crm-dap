@@ -161,6 +161,7 @@ export const NoteInputs = ({
           {showStatus && (
             <SelectInput
               source="status"
+              data-guide="note-status"
               label="resources.notes.fields.status"
               choices={noteStatuses.map((status) => ({
                 id: status.value,

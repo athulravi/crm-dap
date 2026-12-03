@@ -93,7 +93,8 @@ export const SelectInput = (props: SelectInputProps) => {
     create,
     createLabel,
     onCreate,
-
+    // Put the guide hook on the visible trigger button, not the wrapper div.
+    "data-guide": dataGuide,
     ...rest
   } = props;
   const translate = useTranslate();
@@ -269,6 +270,7 @@ export const SelectInput = (props: SelectInputProps) => {
             onValueChange={handleChangeWithCreateSupport}
           >
             <SelectTrigger
+              data-guide={dataGuide}
               className={cn("w-full transition-all hover:bg-accent")}
               disabled={field.disabled}
               aria-labelledby={labelId}
@@ -330,4 +332,6 @@ export type SelectInputProps = ChoicesProps &
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
     emptyValue?: any;
     onChange?: (value: string) => void;
+    // Applied to the visible select trigger button.
+    "data-guide"?: string;
   } & Omit<ComponentProps<typeof FormField>, "id" | "name" | "children">;

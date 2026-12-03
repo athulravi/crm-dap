@@ -20,12 +20,13 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `company-save` | Create company button | `#/companies/create` |
 | `new-deal` | "New deal" button | `#/deals` (also empty state) |
 | `deal-name` | Deal name field | New deal dialog (`#/deals/create`) |
-| `deal-stage` | Stage select | New deal dialog |
+| `deal-stage` | Stage select (on the select button) | New deal dialog |
 | `deal-amount` | Amount field | New deal dialog |
 | `deal-save` | Save button | New deal dialog |
 | `deal-pipeline` | Kanban board container | `#/deals` |
 | `deal-column-<stage>` | One board column. Stages: `opportunity`, `proposal-sent`, `in-negociation` (sic, the app's own spelling), `won`, `lost`, `delayed` | `#/deals` |
 | `note-text` | Add note text box | Contact page, Notes tab (and deal page) |
+| `note-status` | Note status dropdown (Cold / Warm / Hot / In Contract); on the select button itself. Hidden until "Show options" is clicked under the note box | Contact page, Notes tab |
 | `note-save` | "Add this note" button | Contact page, Notes tab (and deal page) |
 | `add-task` | "Add task" button | Contact page (Tasks tab) and dashboard task list |
 | `task-text` | Task description field | Add task dialog |
