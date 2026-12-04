@@ -38,7 +38,13 @@ const DealInfoInputs = () => {
         helperText={false}
         data-guide="deal-name"
       />
-      <TextInput source="description" multiline rows={3} helperText={false} />
+      <TextInput
+        source="description"
+        data-guide="deal-description"
+        multiline
+        rows={3}
+        helperText={false}
+      />
     </div>
   );
 };
@@ -52,6 +58,7 @@ const DealLinkedToInputs = () => {
       </h6>
       <ReferenceInput source="company_id" reference="companies">
         <AutocompleteCompanyInput
+          data-guide="deal-company"
           label="resources.deals.fields.company_id"
           validate={required()}
           modal
@@ -59,7 +66,10 @@ const DealLinkedToInputs = () => {
       </ReferenceInput>
 
       <ReferenceArrayInput source="contact_ids" reference="contacts_summary">
-        <AutocompleteContactInput label="resources.deals.fields.contact_ids" />
+        <AutocompleteContactInput
+          label="resources.deals.fields.contact_ids"
+          data-guide="deal-contacts"
+        />
       </ReferenceArrayInput>
     </div>
   );
@@ -92,6 +102,7 @@ const DealMiscInputs = () => {
       <DateInput
         validate={validateClosingDate}
         source="expected_closing_date"
+        data-guide="deal-close-date"
         helperText={false}
       />
       <SelectInput

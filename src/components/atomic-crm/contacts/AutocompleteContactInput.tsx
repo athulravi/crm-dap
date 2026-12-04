@@ -20,12 +20,14 @@ import { ContactCreateSheet } from "./ContactCreateSheet";
 export const AutocompleteContactInput = ({
   validate,
   label,
-}: Pick<InputProps, "validate" | "label">) => {
+  "data-guide": dataGuide,
+}: Pick<InputProps, "validate" | "label"> & { "data-guide"?: string }) => {
   // The rich option (avatar, title) is too tall for a selected chip
   const getContactName = useGetRecordRepresentation("contacts");
   return (
     <AutocompleteArrayInput
       label={label}
+      data-guide={dataGuide}
       validate={validate}
       optionText={contactOptionText}
       inputText={getContactName}

@@ -20,9 +20,13 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `company-save` | Create company button | `#/companies/create` |
 | `new-deal` | "New deal" button (a link, `<a>`) | `#/deals` (also empty state) |
 | `deal-name` | Deal name field | New deal dialog (`#/deals/create`) |
+| `deal-description` | Description text area | New deal dialog |
+| `deal-company` | Company selector (the combobox button) | New deal dialog |
+| `deal-contacts` | Contacts selector (the visible search input) | New deal dialog |
+| `deal-close-date` | Expected closing date input | New deal dialog |
 | `deal-category` | Category field (on the visible search input; click it to open the list) | New deal dialog |
 | `deal-stage` | Stage select (on the select button) | New deal dialog |
-| `deal-amount` | Amount field | New deal dialog |
+| `deal-amount` | Amount (Budget) input | New deal dialog |
 | `deal-save` | Save button | New deal dialog |
 | `deal-pipeline` | Kanban board container | `#/deals` |
 | `deal-column-<stage>` | One board column. Stages: `opportunity`, `proposal-sent`, `in-negociation` (sic, the app's own spelling), `won`, `lost`, `delayed` | `#/deals` |

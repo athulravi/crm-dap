@@ -8,8 +8,9 @@ export const AutocompleteCompanyInput = ({
   validate,
   label,
   modal,
+  "data-guide": dataGuide,
 }: Pick<InputProps, "validate" | "label"> &
-  Pick<PopoverPrimitive.Root.Props, "modal">) => {
+  Pick<PopoverPrimitive.Root.Props, "modal"> & { "data-guide"?: string }) => {
   const [create] = useCreate();
   const { identity } = useGetIdentity();
   const notify = useNotify();
@@ -42,6 +43,7 @@ export const AutocompleteCompanyInput = ({
   return (
     <AutocompleteInput
       label={label}
+      data-guide={dataGuide}
       optionText="name"
       helperText={false}
       onCreate={handleCreateCompany}

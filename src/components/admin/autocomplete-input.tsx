@@ -87,6 +87,8 @@ export const AutocompleteInput = (
       filterToQuery?: (searchText: string) => any;
       translateChoice?: boolean;
       placeholder?: string;
+      // Applied to the visible combobox button.
+      "data-guide"?: string;
       inputText?:
         React.ReactNode | ((option: any | undefined) => React.ReactNode);
     } & Pick<PopoverPrimitive.Root.Props, "modal">,
@@ -235,6 +237,7 @@ export const AutocompleteInput = (
                   <Button
                     variant="outline"
                     role="combobox"
+                    data-guide={props["data-guide"]}
                     aria-expanded={open}
                     aria-label={accessibleName}
                     aria-labelledby={hasLabel ? uniqueId : undefined}
