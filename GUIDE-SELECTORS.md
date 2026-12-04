@@ -18,8 +18,9 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `new-company` | "New company" button | `#/companies` |
 | `company-name` | Company name field | `#/companies/create` and company edit |
 | `company-save` | Create company button | `#/companies/create` |
-| `new-deal` | "New deal" button | `#/deals` (also empty state) |
+| `new-deal` | "New deal" button (a link, `<a>`) | `#/deals` (also empty state) |
 | `deal-name` | Deal name field | New deal dialog (`#/deals/create`) |
+| `deal-category` | Category field (on the visible search input; click it to open the list) | New deal dialog |
 | `deal-stage` | Stage select (on the select button) | New deal dialog |
 | `deal-amount` | Amount field | New deal dialog |
 | `deal-save` | Save button | New deal dialog |
@@ -36,3 +37,5 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 Notes:
 - The app uses hash URLs (for example `https://athulravi.github.io/crm-dap/#/deals`). Use "URL contains" rules on the part after `#`.
 - Some fields exist twice in the DOM only when two forms are open at once (for example a dialog over a page); scope with a parent selector if needed.
+
+URLs: the Deals page is `#/deals`; the create form is a dialog over the board at `#/deals/create`.

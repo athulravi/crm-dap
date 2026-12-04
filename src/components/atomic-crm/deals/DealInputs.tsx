@@ -76,6 +76,7 @@ const DealMiscInputs = () => {
 
       <AutocompleteArrayInput
         source="categories"
+        data-guide="deal-category"
         choices={dealCategories}
         optionText="label"
         optionValue="value"

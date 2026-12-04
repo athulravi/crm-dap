@@ -77,6 +77,8 @@ export const AutocompleteArrayInput = (
       filterToQuery?: (searchText: string) => any;
       translateChoice?: boolean;
       placeholder?: string;
+      // Applied to the visible search input.
+      "data-guide"?: string;
       inputText?:
         React.ReactNode | ((option: any | undefined) => React.ReactNode);
     },
@@ -256,6 +258,7 @@ export const AutocompleteArrayInput = (
                 {/* Avoid having the "Search" Icon by not using CommandInput */}
                 <CommandPrimitive.Input
                   ref={inputRef}
+                  data-guide={props["data-guide"]}
                   value={filterValue}
                   onValueChange={(filter) => {
                     setFilterValue(filter);
