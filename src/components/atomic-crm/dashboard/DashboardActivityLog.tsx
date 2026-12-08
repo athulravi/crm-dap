@@ -9,7 +9,7 @@ export function DashboardActivityLog() {
   const isMobile = useIsMobile();
   const translate = useTranslate();
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col" data-guide="dash-activity">
       <div className="flex items-center mb-4 md:mb-2">
         <div className="mr-3 flex">
           <Clock className="text-muted-foreground w-6 h-6" />

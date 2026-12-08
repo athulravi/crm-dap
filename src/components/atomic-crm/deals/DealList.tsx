@@ -126,8 +126,8 @@ const DealLayout = () => {
 
 const DealActions = () => (
   <TopToolbar>
-    <FilterButton />
-    <DataImportButton resource="deals" />
+    <FilterButton data-guide="deals-filters" />
+    <DataImportButton resource="deals" data-guide="deals-import" />
     <ExportButton />
     <CreateButton label="resources.deals.action.new" data-guide="new-deal" />
   </TopToolbar>

@@ -46,6 +46,7 @@ export const ExportButton = (props: ExportButtonProps) => {
     exporter: customExporter,
     meta,
     className = "cursor-pointer",
+    "data-guide": dataGuide,
   } = props;
   const {
     getData,
@@ -110,6 +111,7 @@ export const ExportButton = (props: ExportButtonProps) => {
       onClick={handleClick}
       disabled={total === 0}
       className={className}
+      data-guide={dataGuide}
     >
       {icon}
       {label}
@@ -121,6 +123,7 @@ const defaultIcon = <Download />;
 
 export interface ExportButtonProps {
   className?: string;
+  "data-guide"?: string;
   exporter?: Exporter;
   icon?: React.ReactNode;
   label?: string;

@@ -29,6 +29,7 @@ export const ContactListFilter = () => {
 
   return (
     <ResponsiveFilters
+      data-guide="contacts-filters"
       // on mobile, the header's global search replaces the name search
       searchInput={
         isMobile

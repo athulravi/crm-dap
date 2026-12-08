@@ -8,7 +8,7 @@ import { TasksListContent } from "../tasks/TasksListContent";
 export const TasksList = () => {
   const translate = useTranslate();
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-2" data-guide="dash-tasks">
       <div className="flex items-center">
         <div className="mr-3 flex">
           <CheckSquare className="text-muted-foreground w-6 h-6" />

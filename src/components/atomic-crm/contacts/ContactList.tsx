@@ -66,7 +66,7 @@ const ContactListLayoutDesktop = () => {
     <div className="flex flex-row gap-8">
       <ContactListFilter />
       <div className="w-full flex flex-col gap-4">
-        <Card className="py-0">
+        <Card className="py-0" data-guide="contacts-list">
           <ContactListContent />
         </Card>
       </div>
@@ -89,8 +89,8 @@ const ContactBulkActionButtons = () => (
 const ContactListActions = () => (
   <TopToolbar>
     <SortButton fields={["first_name", "last_name", "last_seen"]} />
-    <DataImportButton resource="contacts" />
-    <ExportButton exporter={exporter} />
+    <DataImportButton resource="contacts" data-guide="contacts-import" />
+    <ExportButton exporter={exporter} data-guide="contacts-export" />
     <CreateButton data-guide="new-contact" />
   </TopToolbar>
 );

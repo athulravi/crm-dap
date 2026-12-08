@@ -113,6 +113,7 @@ export const GlobalSearchButton = ({
           variant="ghost"
           size="icon"
           className="rounded-full"
+          data-guide="global-search"
           onClick={openDialog}
           aria-label={translate("crm.search.title")}
         >
@@ -126,6 +127,7 @@ export const GlobalSearchButton = ({
           onClick={openDialog}
           aria-label={translate("crm.search.title")}
           aria-keyshortcuts="Control+K Meta+K"
+          data-guide="global-search"
           className="mr-2 w-40 justify-start bg-background px-3 font-normal text-muted-foreground lg:w-64"
         >
           <Search />

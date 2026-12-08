@@ -21,9 +21,11 @@ const FlexForm = (props: React.FormHTMLAttributes<HTMLFormElement>) => (
 export const ResponsiveFilters = ({
   children,
   searchInput,
+  "data-guide": dataGuide,
 }: {
   children: React.ReactNode;
   searchInput?: Partial<SearchInputProps>;
+  "data-guide"?: string;
 }) => {
   const translate = useTranslate();
   const {
@@ -120,7 +122,10 @@ export const ResponsiveFilters = ({
   }
 
   return (
-    <div className="w-52 min-w-52 order-first pt-0.75 flex flex-col gap-4">
+    <div
+      className="w-52 min-w-52 order-first pt-0.75 flex flex-col gap-4"
+      data-guide={dataGuide}
+    >
       <FilterLiveForm>
         <SearchInput source={source} {...otherSearchInputProps} />
       </FilterLiveForm>

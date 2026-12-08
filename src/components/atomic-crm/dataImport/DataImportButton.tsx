@@ -12,8 +12,10 @@ import type { ImportableResourceName } from "./useImportableResources";
  */
 export const DataImportButton = ({
   resource,
+  "data-guide": dataGuide,
 }: {
   resource?: ImportableResourceName;
+  "data-guide"?: string;
 }) => {
   const translate = useTranslate();
   const { resources, isImporting, openDialog } = useDataImportContext();
@@ -27,6 +29,7 @@ export const DataImportButton = ({
   return (
     <Button
       variant="outline"
+      data-guide={dataGuide}
       onClick={() => openDialog(resource)}
       disabled={isImporting}
       title={isImporting ? translate("crm.data_import.in_progress") : undefined}

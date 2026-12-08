@@ -89,7 +89,7 @@ export const DealsChart = memo(() => {
     { min: 0, max: 0 },
   );
   return (
-    <div className="flex flex-col">
+    <div className="flex flex-col" data-guide="dash-revenue">
       <div className="flex items-center mb-4">
         <div className="mr-3 flex">
           <TrendingUp className="text-muted-foreground w-6 h-6" />

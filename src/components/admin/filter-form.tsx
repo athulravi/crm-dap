@@ -228,6 +228,7 @@ export const FilterButton = (props: FilterButtonProps) => {
     disableSaveQuery,
     size,
     variant = "outline",
+    "data-guide": dataGuide,
     ...rest
   } = props;
   const filters = useFilterContext() || filtersProp;
@@ -334,6 +335,7 @@ export const FilterButton = (props: FilterButtonProps) => {
             <Button
               type="button"
               className="add-filter"
+              data-guide={dataGuide}
               variant={variant}
               size={size}
               aria-haspopup="true"
@@ -444,6 +446,8 @@ export const FilterButton = (props: FilterButtonProps) => {
 
 export interface FilterButtonProps extends HtmlHTMLAttributes<HTMLDivElement> {
   className?: string;
+  // Applied to the visible "Add filter" button, not the wrapper div.
+  "data-guide"?: string;
   disableSaveQuery?: boolean;
   filters?: ReactNode[];
   resource?: string;

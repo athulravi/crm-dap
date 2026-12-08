@@ -33,7 +33,7 @@ export const HotContacts = () => {
   );
 
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-2" data-guide="dash-hot-contacts">
       <div className="flex items-center">
         <div className="mr-3 flex">
           <Users className="text-muted-foreground w-6 h-6" />
