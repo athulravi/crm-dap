@@ -23,7 +23,10 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `contacts-export` | "Export" button | `#/contacts` |
 | `contact-first-name` | First name field | `#/contacts/create` and contact edit |
 | `contact-last-name` | Last name field | `#/contacts/create` and contact edit |
-| `contact-email` | Email field | `#/contacts/create` and contact edit |
+| `contact-title` | Title field | `#/contacts/create` and contact edit |
+| `contact-company` | Company selector | `#/contacts/create` and contact edit |
+| `contact-email` | Email field (first row) | `#/contacts/create` and contact edit |
+| `contact-account-manager` | Account manager selector | `#/contacts/create` and contact edit |
 | `contact-save` | Save button | `#/contacts/create` |
 | `new-company` | "New company" button | `#/companies` |
 | `companies-list` | The grid of company cards | `#/companies` |

@@ -95,9 +95,12 @@ const ContactPositionInputs = () => {
       <h6 className="text-lg font-semibold">
         {translate("resources.contacts.field_categories.position")}
       </h6>
-      <TextInput source="title" helperText={false} />
+      <TextInput source="title" helperText={false} data-guide="contact-title" />
       <ReferenceInput source="company_id" reference="companies" perPage={10}>
-        <AutocompleteCompanyInput label="resources.contacts.fields.company_id" />
+        <AutocompleteCompanyInput
+          label="resources.contacts.fields.company_id"
+          data-guide="contact-company"
+        />
       </ReferenceInput>
     </div>
   );
@@ -236,6 +239,7 @@ const ContactMiscInputs = () => {
           helperText={false}
           optionText={saleOptionRenderer}
           validate={required()}
+          data-guide="contact-account-manager"
         />
       </ReferenceInput>
     </div>
