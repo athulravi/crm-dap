@@ -9,8 +9,19 @@ type UsertourApi = {
 const getUsertour = (): UsertourApi | undefined =>
   (window as unknown as { usertour?: UsertourApi }).usertour;
 
+export const USERTOUR_SUFFIX_STORAGE_KEY = "demo-usertour-suffix";
+
+/** Per-browser random suffix, so each browser is its own Usertour user. */
+const getUserSuffix = (): string => {
+  const existing = localStorage.getItem(USERTOUR_SUFFIX_STORAGE_KEY);
+  if (existing) return existing;
+  const suffix = Math.random().toString(36).slice(2, 10);
+  localStorage.setItem(USERTOUR_SUFFIX_STORAGE_KEY, suffix);
+  return suffix;
+};
+
 const identify = (usertour: UsertourApi, persona: Persona) =>
-  usertour.identify(persona.id, {
+  usertour.identify(`${persona.id}-${getUserSuffix()}`, {
     name: persona.name,
     role: persona.role,
     signed_up_at: getSignedUpAt(persona),
@@ -41,4 +52,11 @@ export const switchUsertourPersona = (persona: Persona) => {
   if (!usertour) return;
   usertour.reset();
   identify(usertour, persona);
+};
+
+/** Forgets this browser's Usertour user and reloads, to replay the tours from scratch. */
+export const resetDemo = () => {
+  getUsertour()?.reset();
+  localStorage.removeItem(USERTOUR_SUFFIX_STORAGE_KEY);
+  window.location.reload();
 };

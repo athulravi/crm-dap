@@ -16,6 +16,7 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `dash-activity` | Latest Activity block (heading and card) | Dashboard `#/` |
 | `demo-persona-menu` | "Demo persona" group in the user menu | All pages (open the avatar menu) |
 | `demo-persona-rep-new` / `demo-persona-rep-exp` / `demo-persona-mgr-01` | Persona options | User menu |
+| `demo-reset` | "Reset demo" item (new Usertour user, reloads) | User menu |
 | `new-contact` | "New contact" button | `#/contacts` (also empty state) |
 | `contacts-list` | The contacts list card | `#/contacts` |
 | `contacts-filters` | The filters sidebar (search plus filter categories) | `#/contacts` |

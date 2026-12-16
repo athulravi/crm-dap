@@ -1,4 +1,4 @@
-import { Check, UserCog } from "lucide-react";
+import { Check, RotateCcw, UserCog } from "lucide-react";
 import { useState } from "react";
 import {
   DropdownMenuGroup,
@@ -8,7 +8,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 import { getCurrentPersona, PERSONAS, setCurrentPersona } from "./personas";
-import { switchUsertourPersona } from "./usertour";
+import { resetDemo, switchUsertourPersona } from "./usertour";
 
 /** Demo-only "Demo persona" selector, shown inside the user menu. */
 export const PersonaMenu = () => {
@@ -41,6 +41,14 @@ export const PersonaMenu = () => {
             {persona.id === currentId ? <Check className="size-4" /> : null}
           </DropdownMenuItem>
         ))}
+        <DropdownMenuItem
+          onClick={resetDemo}
+          data-guide="demo-reset"
+          className="cursor-pointer gap-2"
+        >
+          <RotateCcw className="size-4" />
+          Reset demo
+        </DropdownMenuItem>
       </DropdownMenuGroup>
       <DropdownMenuSeparator />
     </>
