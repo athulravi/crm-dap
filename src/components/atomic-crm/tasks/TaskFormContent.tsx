@@ -42,11 +42,13 @@ export const TaskFormContent = ({
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         <DateTimeInput
           source="due_date"
+          data-guide="task-due-date"
           helperText={false}
           validate={required()}
         />
         <SelectInput
           source="type"
+          data-guide="task-type"
           validate={required()}
           choices={taskTypes}
           optionText="label"

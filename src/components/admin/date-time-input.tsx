@@ -54,8 +54,9 @@ export const DateTimeInput = ({
   validate,
   disabled,
   readOnly,
+  "data-guide": dataGuide,
   ...rest
-}: DateTimeInputProps) => {
+}: DateTimeInputProps & { "data-guide"?: string }) => {
   const { field, id, isRequired } = useInput({
     defaultValue,
     onBlur,
@@ -183,6 +184,7 @@ export const DateTimeInput = ({
           defaultValue={format(initialDefaultValueRef.current)}
           key={inputKey}
           type="datetime-local"
+          data-guide={dataGuide}
           onChange={handleChange}
           onFocus={handleFocus}
           onBlur={handleBlur}

@@ -53,6 +53,8 @@ Stable `data-guide` hooks for Usertour (use the CSS selector `[data-guide="..."]
 | `note-save` | "Add this note" button | Contact page, Notes tab (and deal page) |
 | `add-task` | "Add task" button | Contact page (Tasks tab) and dashboard task list |
 | `task-text` | Task description field | Add task dialog |
+| `task-type` | Task type selector | Add task dialog |
+| `task-due-date` | Due date input | Add task dialog |
 | `task-save` | Save button | Add task dialog |
 
 Notes:
